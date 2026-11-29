@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-06-01",
-    "forecast": 68.8,
-    "model_highs": {
-      "ecmwf_ifs025": 74,
-      "gfs_seamless": 72,
-      "icon_seamless": 68,
-      "gem_seamless": 71,
-      "nws": 62
-    },
-    "actual": 72.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "72-73\u00b0F",
-    "logged_at": "2026-05-30T08:15:50.286913",
-    "updated_at": "2026-06-02T09:58:35.348616"
-  },
-  {
     "date": "2026-06-02",
     "forecast": 70.9,
     "model_highs": {
@@ -2611,11 +2595,11 @@
       "icon_seamless": 67,
       "gem_seamless": 67
     },
-    "actual": 67.0,
-    "actual_source": "open_meteo_archive",
+    "actual": 68.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "68-69\u00b0F",
     "logged_at": "2026-11-18T14:43:42.473635",
-    "updated_at": "2026-11-21T13:48:03.535196"
+    "updated_at": "2026-11-29T04:14:00.531627"
   },
   {
     "date": "2026-11-21",
@@ -2724,9 +2708,9 @@
   },
   {
     "date": "2026-11-28",
-    "forecast": 53.5,
+    "forecast": 53.7,
     "model_highs": {
-      "ecmwf_ifs025": 52,
+      "ecmwf_ifs025": 53,
       "gfs_seamless": 55,
       "icon_seamless": 53,
       "gem_seamless": 53
@@ -2735,29 +2719,29 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-26T15:54:24.480595",
-    "updated_at": "2026-11-28T23:01:24.129187"
+    "updated_at": "2026-11-29T04:13:55.007751"
   },
   {
     "date": "2026-11-29",
-    "forecast": 44.7,
+    "forecast": 45.4,
     "model_highs": {
-      "ecmwf_ifs025": 43,
-      "gfs_seamless": 45,
+      "ecmwf_ifs025": 44,
+      "gfs_seamless": 46,
       "icon_seamless": 45,
-      "gem_seamless": 45
+      "gem_seamless": 46
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-27T15:42:41.320512",
-    "updated_at": "2026-11-28T23:01:25.533593"
+    "updated_at": "2026-11-29T04:13:56.142639"
   },
   {
     "date": "2026-11-30",
-    "forecast": 38.9,
+    "forecast": 38.4,
     "model_highs": {
       "ecmwf_ifs025": 38,
-      "gfs_seamless": 40,
+      "gfs_seamless": 38,
       "icon_seamless": 39,
       "gem_seamless": 38
     },
@@ -2765,6 +2749,6 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-28T14:38:50.310737",
-    "updated_at": "2026-11-28T23:01:26.891290"
+    "updated_at": "2026-11-29T04:13:57.282558"
   }
 ]

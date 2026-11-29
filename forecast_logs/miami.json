@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-06-01",
-    "forecast": 87.5,
-    "model_highs": {
-      "ecmwf_ifs025": 89,
-      "gfs_seamless": 90,
-      "icon_seamless": 91,
-      "gem_seamless": 90,
-      "nws": 82
-    },
-    "actual": 92.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "92-93\u00b0F",
-    "logged_at": "2026-05-30T08:14:43.523705",
-    "updated_at": "2026-06-02T15:54:45.268500"
-  },
-  {
     "date": "2026-06-02",
     "forecast": 87.9,
     "model_highs": {
@@ -2653,11 +2637,11 @@
       "icon_seamless": 76,
       "gem_seamless": 79
     },
-    "actual": 78.0,
-    "actual_source": "open_meteo_archive",
+    "actual": 77.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "76-77\u00b0F",
     "logged_at": "2026-11-21T13:48:02.736109",
-    "updated_at": "2026-11-24T16:35:54.750324"
+    "updated_at": "2026-11-29T04:13:58.867875"
   },
   {
     "date": "2026-11-24",
@@ -2732,14 +2716,14 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-26T15:54:23.984874",
-    "updated_at": "2026-11-28T23:01:24.105603"
+    "updated_at": "2026-11-29T04:13:54.968461"
   },
   {
     "date": "2026-11-29",
-    "forecast": 80.1,
+    "forecast": 79.8,
     "model_highs": {
       "ecmwf_ifs025": 79,
-      "gfs_seamless": 77,
+      "gfs_seamless": 76,
       "icon_seamless": 80,
       "gem_seamless": 80
     },
@@ -2747,21 +2731,21 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-27T15:42:41.267026",
-    "updated_at": "2026-11-28T23:01:25.632525"
+    "updated_at": "2026-11-29T04:13:56.100903"
   },
   {
     "date": "2026-11-30",
-    "forecast": 84.4,
+    "forecast": 82.1,
     "model_highs": {
-      "ecmwf_ifs025": 82,
-      "gfs_seamless": 84,
+      "ecmwf_ifs025": 83,
+      "gfs_seamless": 80,
       "icon_seamless": 81,
-      "gem_seamless": 85
+      "gem_seamless": 80
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-28T14:38:50.296979",
-    "updated_at": "2026-11-28T23:01:26.995593"
+    "updated_at": "2026-11-29T04:13:57.232765"
   }
 ]
