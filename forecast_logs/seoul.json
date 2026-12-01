@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-06-03",
-    "forecast": 23.6,
-    "model_highs": {
-      "gfs_seamless": 19.4,
-      "icon_seamless": 27.2,
-      "gem_seamless": 26.7
-    },
-    "actual": 27.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "27\u00b0C",
-    "logged_at": "2026-06-01T11:05:16.782639",
-    "updated_at": "2026-06-03T20:44:58.132372"
-  },
-  {
     "date": "2026-06-04",
     "forecast": 23.3,
     "model_highs": {
@@ -2427,17 +2413,17 @@
       "icon_seamless": 13.9,
       "gem_seamless": 15.0
     },
-    "actual": 13.2,
-    "actual_source": "open_meteo_archive",
+    "actual": 15.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "15\u00b0C",
     "logged_at": "2026-11-28T14:38:55.448810",
-    "updated_at": "2026-11-30T17:35:26.329354"
+    "updated_at": "2026-12-01T08:04:03.559179"
   },
   {
     "date": "2026-12-01",
-    "forecast": 12.8,
+    "forecast": 13.0,
     "model_highs": {
-      "ecmwf_ifs025": 11.1,
+      "ecmwf_ifs025": 11.7,
       "gfs_seamless": 13.3,
       "icon_seamless": 12.8,
       "gem_seamless": 12.8
@@ -2446,21 +2432,36 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-29T14:39:37.340724",
-    "updated_at": "2026-11-30T17:35:23.537573"
+    "updated_at": "2026-12-01T08:04:00.220891"
   },
   {
     "date": "2026-12-02",
-    "forecast": 11.7,
+    "forecast": 13.1,
     "model_highs": {
-      "ecmwf_ifs025": 12.2,
-      "gfs_seamless": 11.7,
-      "icon_seamless": 10.6,
-      "gem_seamless": 11.1
+      "ecmwf_ifs025": 13.3,
+      "gfs_seamless": 12.2,
+      "icon_seamless": 12.2,
+      "gem_seamless": 12.8
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-11-30T17:35:24.842234",
-    "updated_at": "2026-11-30T17:35:24.842243"
+    "updated_at": "2026-12-01T08:04:01.334246"
+  },
+  {
+    "date": "2026-12-03",
+    "forecast": 11.7,
+    "model_highs": {
+      "ecmwf_ifs025": 11.1,
+      "gfs_seamless": 12.2,
+      "icon_seamless": 10.0,
+      "gem_seamless": 12.8
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-01T08:04:02.590749",
+    "updated_at": "2026-12-01T08:04:02.590754"
   }
 ]
