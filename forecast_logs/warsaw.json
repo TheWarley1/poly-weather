@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-06-05",
-    "forecast": 25.7,
-    "model_highs": {
-      "ecmwf_ifs025": 25.0,
-      "gfs_seamless": 26.1,
-      "icon_seamless": 25.6,
-      "gem_seamless": 26.7
-    },
-    "actual": 26.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "26\u00b0C",
-    "logged_at": "2026-06-03T10:36:06.268209",
-    "updated_at": "2026-06-06T01:56:39.459307"
-  },
-  {
     "date": "2026-06-06",
     "forecast": 23.9,
     "model_highs": {
@@ -2584,11 +2569,11 @@
       "icon_seamless": -2.2,
       "gem_seamless": -1.1
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 0.0,
+    "actual_source": "metar_iem",
+    "resolution_bin": "0\u00b0C",
     "logged_at": "2026-11-30T17:35:35.079368",
-    "updated_at": "2026-12-02T09:36:28.458153"
+    "updated_at": "2026-12-03T13:59:36.246175"
   },
   {
     "date": "2026-12-03",
@@ -2603,21 +2588,36 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-01T08:04:12.186164",
-    "updated_at": "2026-12-02T09:36:29.669992"
+    "updated_at": "2026-12-03T13:59:32.580555"
   },
   {
     "date": "2026-12-04",
-    "forecast": 1.4,
+    "forecast": 1.0,
     "model_highs": {
       "ecmwf_ifs025": 1.1,
-      "gfs_seamless": 1.7,
-      "icon_seamless": 1.1,
-      "gem_seamless": 2.2
+      "gfs_seamless": 1.1,
+      "icon_seamless": 0.6,
+      "gem_seamless": 1.7
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-02T09:36:30.881074",
-    "updated_at": "2026-12-02T09:36:30.881079"
+    "updated_at": "2026-12-03T13:59:34.133739"
+  },
+  {
+    "date": "2026-12-05",
+    "forecast": 1.9,
+    "model_highs": {
+      "ecmwf_ifs025": 1.7,
+      "gfs_seamless": 1.1,
+      "icon_seamless": 2.2,
+      "gem_seamless": 2.8
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-03T13:59:35.656571",
+    "updated_at": "2026-12-03T13:59:35.656581"
   }
 ]
