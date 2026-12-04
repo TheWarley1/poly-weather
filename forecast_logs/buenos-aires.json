@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-06-06",
-    "forecast": 18.1,
-    "model_highs": {
-      "ecmwf_ifs025": 17.2,
-      "gfs_seamless": 18.9,
-      "icon_seamless": 17.8,
-      "gem_seamless": 19.4
-    },
-    "actual": 17.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "17\u00b0C",
-    "logged_at": "2026-06-05T09:02:53.433831",
-    "updated_at": "2026-06-07T08:43:58.757968"
-  },
-  {
     "date": "2026-06-07",
     "forecast": 15.9,
     "model_highs": {
@@ -2520,11 +2505,11 @@
       "icon_seamless": 27.2,
       "gem_seamless": 25.6
     },
-    "actual": 26.6,
-    "actual_source": "open_meteo_archive",
+    "actual": 28.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "28\u00b0C",
     "logged_at": "2026-11-29T14:39:39.543980",
-    "updated_at": "2026-12-02T09:36:24.933105"
+    "updated_at": "2026-12-04T09:21:38.005859"
   },
   {
     "date": "2026-12-02",
@@ -2558,32 +2543,32 @@
   },
   {
     "date": "2026-12-04",
-    "forecast": 30.1,
+    "forecast": 30.7,
     "model_highs": {
-      "ecmwf_ifs025": 28.9,
-      "gfs_seamless": 32.2,
-      "icon_seamless": 28.9,
-      "gem_seamless": 28.3
+      "ecmwf_ifs025": 30.0,
+      "gfs_seamless": 31.7,
+      "icon_seamless": 29.4,
+      "gem_seamless": 29.4
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-03T13:59:09.090727",
-    "updated_at": "2026-12-03T13:59:09.090730"
+    "updated_at": "2026-12-04T09:20:36.674818"
   },
   {
     "date": "2026-12-05",
-    "forecast": 31.1,
+    "forecast": 31.6,
     "model_highs": {
-      "ecmwf_ifs025": 30.0,
-      "gfs_seamless": 33.3,
-      "icon_seamless": 30.0,
-      "gem_seamless": 28.9
+      "ecmwf_ifs025": 31.1,
+      "gfs_seamless": 32.2,
+      "icon_seamless": 30.6,
+      "gem_seamless": 30.0
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-03T13:59:10.640148",
-    "updated_at": "2026-12-03T13:59:10.640152"
+    "updated_at": "2026-12-04T09:20:37.888063"
   }
 ]
