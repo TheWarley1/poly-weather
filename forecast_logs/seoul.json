@@ -2422,11 +2422,11 @@
       "icon_seamless": 9.4,
       "gem_seamless": 10.0
     },
-    "actual": 9.5,
-    "actual_source": "open_meteo_archive",
+    "actual": 11.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "11\u00b0C",
     "logged_at": "2026-12-02T09:36:20.946297",
-    "updated_at": "2026-12-04T19:58:50.786869"
+    "updated_at": "2026-12-05T23:32:35.064970"
   },
   {
     "date": "2026-12-05",
@@ -2437,40 +2437,40 @@
       "icon_seamless": 10.0,
       "gem_seamless": 10.0
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 9.6,
+    "actual_source": "open_meteo_archive",
+    "resolution_bin": "10\u00b0C",
     "logged_at": "2026-12-03T13:59:08.859255",
-    "updated_at": "2026-12-05T14:48:23.439275"
+    "updated_at": "2026-12-05T23:32:34.456676"
   },
   {
     "date": "2026-12-06",
-    "forecast": 12.7,
+    "forecast": 12.3,
     "model_highs": {
       "ecmwf_ifs025": 13.3,
       "gfs_seamless": 11.1,
-      "icon_seamless": 11.7,
-      "gem_seamless": 12.2
-    },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
-    "logged_at": "2026-12-04T09:20:37.472191",
-    "updated_at": "2026-12-05T14:48:24.770509"
-  },
-  {
-    "date": "2026-12-07",
-    "forecast": 12.4,
-    "model_highs": {
-      "ecmwf_ifs025": 12.2,
-      "gfs_seamless": 12.8,
-      "icon_seamless": 11.7,
+      "icon_seamless": 11.1,
       "gem_seamless": 11.7
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
+    "logged_at": "2026-12-04T09:20:37.472191",
+    "updated_at": "2026-12-05T23:32:06.897411"
+  },
+  {
+    "date": "2026-12-07",
+    "forecast": 11.6,
+    "model_highs": {
+      "ecmwf_ifs025": 11.7,
+      "gfs_seamless": 12.2,
+      "icon_seamless": 10.6,
+      "gem_seamless": 11.1
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
     "logged_at": "2026-12-05T14:48:26.082528",
-    "updated_at": "2026-12-05T14:48:26.082533"
+    "updated_at": "2026-12-05T23:32:08.194292"
   }
 ]
