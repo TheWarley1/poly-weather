@@ -2705,18 +2705,18 @@
       "icon_seamless": 56,
       "gem_seamless": 56
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 55.3,
+    "actual_source": "open_meteo_archive",
+    "resolution_bin": "56-57\u00b0F",
     "logged_at": "2026-12-04T19:58:43.034740",
-    "updated_at": "2026-12-07T04:53:10.599429"
+    "updated_at": "2026-12-07T17:42:42.477218"
   },
   {
     "date": "2026-12-07",
-    "forecast": 58.3,
+    "forecast": 57.3,
     "model_highs": {
       "ecmwf_ifs025": 57,
-      "gfs_seamless": 59,
+      "gfs_seamless": 56,
       "icon_seamless": 59,
       "gem_seamless": 56
     },
@@ -2724,21 +2724,36 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-05T14:48:19.161539",
-    "updated_at": "2026-12-07T04:53:11.880884"
+    "updated_at": "2026-12-07T17:42:38.049299"
   },
   {
     "date": "2026-12-08",
-    "forecast": 60.3,
+    "forecast": 60.0,
     "model_highs": {
-      "ecmwf_ifs025": 62,
-      "gfs_seamless": 60,
-      "icon_seamless": 64,
-      "gem_seamless": 56
+      "ecmwf_ifs025": 61,
+      "gfs_seamless": 59,
+      "icon_seamless": 63,
+      "gem_seamless": 57
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-06T14:46:46.931369",
-    "updated_at": "2026-12-07T04:53:13.142569"
+    "updated_at": "2026-12-07T17:42:39.573611"
+  },
+  {
+    "date": "2026-12-09",
+    "forecast": 62.5,
+    "model_highs": {
+      "ecmwf_ifs025": 63,
+      "gfs_seamless": 64,
+      "icon_seamless": 64,
+      "gem_seamless": 58
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-07T17:42:41.056702",
+    "updated_at": "2026-12-07T17:42:41.056705"
   }
 ]
