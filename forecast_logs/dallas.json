@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-06-11",
-    "forecast": 91.2,
-    "model_highs": {
-      "ecmwf_ifs025": 92,
-      "gfs_seamless": 93,
-      "icon_seamless": 93,
-      "gem_seamless": 93,
-      "nws": 88
-    },
-    "actual": 93.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "92-93\u00b0F",
-    "logged_at": "2026-06-10T02:03:51.588294",
-    "updated_at": "2026-06-12T09:52:21.452176"
-  },
-  {
     "date": "2026-06-12",
     "forecast": 88.5,
     "model_highs": {
@@ -2712,45 +2696,47 @@
   },
   {
     "date": "2026-12-08",
-    "forecast": 56.4,
+    "forecast": 57.4,
     "model_highs": {
-      "ecmwf_ifs025": 53,
+      "ecmwf_ifs025": 54,
       "gfs_seamless": 58,
-      "icon_seamless": 55
+      "icon_seamless": 56,
+      "gem_seamless": 58
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-06T14:46:46.820096",
-    "updated_at": "2026-12-08T17:19:26.332738"
+    "updated_at": "2026-12-09T02:57:38.840330"
   },
   {
     "date": "2026-12-09",
-    "forecast": 60.0,
+    "forecast": 61.4,
     "model_highs": {
-      "gfs_seamless": 60,
-      "icon_seamless": 59,
-      "gem_seamless": 60
+      "ecmwf_ifs025": 60,
+      "gfs_seamless": 61,
+      "icon_seamless": 61,
+      "gem_seamless": 61
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-07T17:42:41.052065",
-    "updated_at": "2026-12-08T17:20:20.566307"
+    "updated_at": "2026-12-09T02:57:40.341850"
   },
   {
     "date": "2026-12-10",
-    "forecast": 61.4,
+    "forecast": 60.3,
     "model_highs": {
-      "ecmwf_ifs025": 59,
-      "gfs_seamless": 62,
+      "ecmwf_ifs025": 58,
+      "gfs_seamless": 59,
       "icon_seamless": 62,
-      "gem_seamless": 59
+      "gem_seamless": 60
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-08T17:20:49.993204",
-    "updated_at": "2026-12-08T17:20:49.993213"
+    "updated_at": "2026-12-09T02:57:41.821709"
   }
 ]
