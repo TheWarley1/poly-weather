@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-06-12",
-    "forecast": 14.8,
-    "model_highs": {
-      "ecmwf_ifs025": 15.0,
-      "gfs_seamless": 13.9,
-      "icon_seamless": 15.6,
-      "gem_seamless": 15.0
-    },
-    "actual": 17.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "17\u00b0C",
-    "logged_at": "2026-06-10T09:41:00.544504",
-    "updated_at": "2026-06-13T02:06:53.089786"
-  },
-  {
     "date": "2026-06-13",
     "forecast": 24.0,
     "model_highs": {
@@ -2605,37 +2590,53 @@
       "icon_seamless": 2.2,
       "gem_seamless": 2.2
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 3.0,
+    "actual_source": "metar_iem",
+    "resolution_bin": "3\u00b0C",
     "logged_at": "2026-12-07T17:47:38.070057",
-    "updated_at": "2026-12-09T19:33:22.657081"
+    "updated_at": "2026-12-10T11:52:16.543976"
   },
   {
     "date": "2026-12-10",
     "forecast": 6.7,
     "model_highs": {
       "ecmwf_ifs025": 5.0,
-      "gfs_seamless": 6.1,
-      "icon_seamless": 6.7
+      "gfs_seamless": 6.7,
+      "icon_seamless": 6.7,
+      "gem_seamless": 6.1
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-08T05:53:41.182420",
-    "updated_at": "2026-12-09T19:34:04.018987"
+    "updated_at": "2026-12-10T11:50:25.073176"
   },
   {
     "date": "2026-12-11",
-    "forecast": 6.1,
+    "forecast": 6.3,
     "model_highs": {
       "icon_seamless": 6.1,
-      "gem_seamless": 5.0
+      "gem_seamless": 5.6
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-09T19:35:25.311423",
-    "updated_at": "2026-12-09T19:35:25.311430"
+    "updated_at": "2026-12-10T11:52:14.292773"
+  },
+  {
+    "date": "2026-12-12",
+    "forecast": 2.1,
+    "model_highs": {
+      "ecmwf_ifs025": 1.1,
+      "gfs_seamless": 2.8,
+      "icon_seamless": 2.2,
+      "gem_seamless": 1.1
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-10T11:52:15.750750",
+    "updated_at": "2026-12-10T11:52:15.750758"
   }
 ]
