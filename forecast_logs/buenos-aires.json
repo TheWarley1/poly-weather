@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-06-14",
-    "forecast": 9.0,
-    "model_highs": {
-      "icon_seamless": 9.4,
-      "gem_seamless": 8.3
-    },
-    "actual": 10.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "10\u00b0C",
-    "logged_at": "2026-06-13T02:06:18.499121",
-    "updated_at": "2026-06-15T11:40:23.308493"
-  },
-  {
     "date": "2026-06-15",
     "forecast": 13.5,
     "model_highs": {
@@ -2543,40 +2530,52 @@
     "model_highs": {
       "gem_seamless": 25.0
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 28.0,
+    "actual_source": "metar_iem",
+    "resolution_bin": "28\u00b0C",
     "logged_at": "2026-12-09T19:33:21.758189",
-    "updated_at": "2026-12-11T22:34:26.829575"
+    "updated_at": "2026-12-12T12:43:30.148030"
   },
   {
     "date": "2026-12-12",
     "forecast": 29.8,
     "model_highs": {
-      "ecmwf_ifs025": 28.3,
-      "gfs_seamless": 30.0,
-      "icon_seamless": 28.9,
       "gem_seamless": 29.4
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-10T11:50:21.849421",
-    "updated_at": "2026-12-11T22:34:28.105730"
+    "updated_at": "2026-12-12T12:43:24.216377"
   },
   {
     "date": "2026-12-13",
-    "forecast": 28.7,
+    "forecast": 29.8,
     "model_highs": {
       "ecmwf_ifs025": 28.3,
       "gfs_seamless": 28.9,
-      "icon_seamless": 27.8,
-      "gem_seamless": 27.2
+      "icon_seamless": 28.9,
+      "gem_seamless": 30.6
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-11T22:34:29.526391",
-    "updated_at": "2026-12-11T22:34:29.526397"
+    "updated_at": "2026-12-12T12:43:25.417816"
+  },
+  {
+    "date": "2026-12-14",
+    "forecast": 27.6,
+    "model_highs": {
+      "ecmwf_ifs025": 27.2,
+      "gfs_seamless": 27.2,
+      "icon_seamless": 25.6,
+      "gem_seamless": 27.8
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-12T12:43:26.623196",
+    "updated_at": "2026-12-12T12:43:26.623203"
   }
 ]
