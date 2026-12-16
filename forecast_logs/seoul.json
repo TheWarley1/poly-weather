@@ -2406,11 +2406,11 @@
     "model_highs": {
       "ecmwf_ifs025": 7.8
     },
-    "actual": 8.2,
-    "actual_source": "open_meteo_archive",
+    "actual": 9.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "9\u00b0C",
     "logged_at": "2026-12-12T12:43:24.100684",
-    "updated_at": "2026-12-14T23:45:10.620033"
+    "updated_at": "2026-12-16T20:31:41.308702"
   },
   {
     "date": "2026-12-15",
@@ -2421,11 +2421,11 @@
       "icon_seamless": 6.7,
       "gem_seamless": 7.8
     },
-    "actual": 6.9,
-    "actual_source": "open_meteo_archive",
+    "actual": 9.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "9\u00b0C",
     "logged_at": "2026-12-13T07:14:04.846009",
-    "updated_at": "2026-12-15T17:20:57.257353"
+    "updated_at": "2026-12-16T20:31:40.111052"
   },
   {
     "date": "2026-12-16",
@@ -2434,40 +2434,37 @@
       "icon_seamless": 6.1,
       "gem_seamless": 6.1
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 6.6,
+    "actual_source": "open_meteo_archive",
+    "resolution_bin": "8\u00b0C",
     "logged_at": "2026-12-14T23:45:09.400171",
-    "updated_at": "2026-12-16T08:14:02.072776"
+    "updated_at": "2026-12-16T20:31:38.771140"
   },
   {
     "date": "2026-12-17",
-    "forecast": 6.4,
+    "forecast": 6.1,
     "model_highs": {
-      "ecmwf_ifs025": 5.6,
-      "gfs_seamless": 7.2,
-      "icon_seamless": 6.1,
       "gem_seamless": 5.6
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-15T17:20:56.031406",
-    "updated_at": "2026-12-16T08:14:03.742936"
+    "updated_at": "2026-12-16T20:31:35.570738"
   },
   {
     "date": "2026-12-18",
-    "forecast": 5.2,
+    "forecast": 5.5,
     "model_highs": {
-      "ecmwf_ifs025": 5.0,
+      "ecmwf_ifs025": 5.6,
       "gfs_seamless": 6.1,
       "icon_seamless": 5.0,
-      "gem_seamless": 3.9
+      "gem_seamless": 4.4
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-16T08:14:05.441836",
-    "updated_at": "2026-12-16T08:14:05.441843"
+    "updated_at": "2026-12-16T20:31:37.209207"
   }
 ]
