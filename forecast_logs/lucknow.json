@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-06-18",
-    "forecast": 40.1,
-    "model_highs": {
-      "ecmwf_ifs025": 38.3,
-      "gfs_seamless": 42.2,
-      "icon_seamless": 40.0,
-      "gem_seamless": 40.6
-    },
-    "actual": 40.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "40\u00b0C",
-    "logged_at": "2026-06-16T10:53:27.383430",
-    "updated_at": "2026-06-18T20:09:20.866553"
-  },
-  {
     "date": "2026-06-19",
     "forecast": 41.7,
     "model_highs": {
@@ -2574,37 +2559,52 @@
       "icon_seamless": 19.4,
       "gem_seamless": 21.1
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 20.0,
+    "actual_source": "metar_iem",
+    "resolution_bin": "20\u00b0C",
     "logged_at": "2026-12-13T07:12:46.283405",
-    "updated_at": "2026-12-15T17:19:29.615475"
+    "updated_at": "2026-12-16T08:17:54.141786"
   },
   {
     "date": "2026-12-16",
-    "forecast": 21.1,
+    "forecast": 20.6,
     "model_highs": {
+      "ecmwf_ifs025": 20.6,
+      "gfs_seamless": 21.1,
+      "icon_seamless": 19.4,
       "gem_seamless": 21.1
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-14T23:45:28.895531",
-    "updated_at": "2026-12-15T17:21:43.999809"
+    "updated_at": "2026-12-16T08:15:37.437254"
   },
   {
     "date": "2026-12-17",
-    "forecast": 21.2,
+    "forecast": 21.1,
     "model_highs": {
       "ecmwf_ifs025": 21.1,
       "gfs_seamless": 22.2,
       "icon_seamless": 20.0,
-      "gem_seamless": 21.7
+      "gem_seamless": 21.1
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-15T17:21:45.732514",
-    "updated_at": "2026-12-15T17:21:45.732524"
+    "updated_at": "2026-12-16T08:15:39.110844"
+  },
+  {
+    "date": "2026-12-18",
+    "forecast": 22.4,
+    "model_highs": {
+      "ecmwf_ifs025": 21.7
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-16T08:17:53.482194",
+    "updated_at": "2026-12-16T08:17:53.482207"
   }
 ]

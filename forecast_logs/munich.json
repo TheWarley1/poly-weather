@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-06-18",
-    "forecast": 28.8,
-    "model_highs": {
-      "ecmwf_ifs025": 28.3,
-      "gfs_seamless": 27.8,
-      "icon_seamless": 30.0,
-      "gem_seamless": 30.6
-    },
-    "actual": 30.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "30\u00b0C",
-    "logged_at": "2026-06-16T10:53:26.976885",
-    "updated_at": "2026-06-19T10:13:58.891452"
-  },
-  {
     "date": "2026-06-19",
     "forecast": 31.5,
     "model_highs": {
@@ -2603,37 +2588,52 @@
       "icon_seamless": 9.4,
       "gem_seamless": 7.8
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 10.0,
+    "actual_source": "metar_iem",
+    "resolution_bin": "10\u00b0C",
     "logged_at": "2026-12-13T07:11:35.765895",
-    "updated_at": "2026-12-15T17:19:29.397778"
+    "updated_at": "2026-12-16T08:16:12.109265"
   },
   {
     "date": "2026-12-16",
-    "forecast": 6.1,
+    "forecast": 5.0,
     "model_highs": {
-      "gem_seamless": 5.6
+      "ecmwf_ifs025": 5.0
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-14T23:47:32.211559",
-    "updated_at": "2026-12-15T17:21:43.821724"
+    "updated_at": "2026-12-16T08:16:07.918291"
   },
   {
     "date": "2026-12-17",
-    "forecast": 5.8,
+    "forecast": 5.0,
     "model_highs": {
       "ecmwf_ifs025": 6.1,
       "gfs_seamless": 7.8,
-      "icon_seamless": 5.0,
-      "gem_seamless": 5.6
+      "icon_seamless": 3.3,
+      "gem_seamless": 6.1
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-15T17:21:45.490275",
-    "updated_at": "2026-12-15T17:21:45.490284"
+    "updated_at": "2026-12-16T08:16:09.675351"
+  },
+  {
+    "date": "2026-12-18",
+    "forecast": 5.2,
+    "model_highs": {
+      "ecmwf_ifs025": 6.7,
+      "gfs_seamless": 6.1,
+      "icon_seamless": 4.4,
+      "gem_seamless": 5.0
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-16T08:16:11.469819",
+    "updated_at": "2026-12-16T08:16:11.469830"
   }
 ]

@@ -30,16 +30,6 @@
     "updated_at": "2026-06-21T09:34:53.050721"
   },
   {
-    "date": "2026-06-18",
-    "forecast": null,
-    "model_highs": {},
-    "actual": 19.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": null,
-    "logged_at": "2026-06-19T10:11:38.598293",
-    "updated_at": "2026-06-19T10:11:38.598304"
-  },
-  {
     "date": "2026-06-21",
     "forecast": 20.3,
     "model_highs": {
@@ -2571,11 +2561,11 @@
       "icon_seamless": 34.4,
       "gem_seamless": 32.8
     },
-    "actual": 32.4,
-    "actual_source": "open_meteo_archive",
+    "actual": 34.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "34\u00b0C",
     "logged_at": "2026-12-12T12:45:33.514539",
-    "updated_at": "2026-12-15T17:21:47.961435"
+    "updated_at": "2026-12-16T08:16:13.406571"
   },
   {
     "date": "2026-12-15",
@@ -2586,37 +2576,38 @@
       "icon_seamless": 31.1,
       "gem_seamless": 33.3
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 32.4,
+    "actual_source": "open_meteo_archive",
+    "resolution_bin": "32\u00b0C",
     "logged_at": "2026-12-14T02:51:05.010568",
-    "updated_at": "2026-12-15T17:19:29.555995"
+    "updated_at": "2026-12-16T08:16:12.905170"
   },
   {
     "date": "2026-12-16",
-    "forecast": 25.4,
+    "forecast": 26.3,
     "model_highs": {
-      "gem_seamless": 23.3
+      "icon_seamless": 25.0,
+      "gem_seamless": 24.4
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-14T23:45:04.926766",
-    "updated_at": "2026-12-15T17:21:44.014377"
+    "updated_at": "2026-12-16T08:15:41.633346"
   },
   {
     "date": "2026-12-17",
-    "forecast": 23.2,
+    "forecast": 24.3,
     "model_highs": {
       "ecmwf_ifs025": 22.2,
-      "gfs_seamless": 20.6,
-      "icon_seamless": 23.3,
+      "gfs_seamless": 23.9,
+      "icon_seamless": 23.9,
       "gem_seamless": 20.6
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-15T17:21:45.758140",
-    "updated_at": "2026-12-15T17:21:45.758149"
+    "updated_at": "2026-12-16T08:16:11.517847"
   }
 ]
