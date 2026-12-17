@@ -2669,11 +2669,11 @@
       "icon_seamless": 50,
       "gem_seamless": 49
     },
-    "actual": 49.2,
-    "actual_source": "open_meteo_archive",
+    "actual": 50.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "50-51\u00b0F",
     "logged_at": "2026-12-12T12:41:17.454208",
-    "updated_at": "2026-12-16T20:29:31.944354"
+    "updated_at": "2026-12-17T11:59:17.377910"
   },
   {
     "date": "2026-12-15",
@@ -2699,26 +2699,26 @@
       "icon_seamless": 65,
       "gem_seamless": 64
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 64.8,
+    "actual_source": "open_meteo_archive",
+    "resolution_bin": "66-67\u00b0F",
     "logged_at": "2026-12-14T23:42:23.608607",
-    "updated_at": "2026-12-17T03:41:59.013336"
+    "updated_at": "2026-12-17T11:59:16.407724"
   },
   {
     "date": "2026-12-17",
-    "forecast": 55.6,
+    "forecast": 55.4,
     "model_highs": {
       "ecmwf_ifs025": 53,
       "gfs_seamless": 56,
-      "icon_seamless": 55,
+      "icon_seamless": 54,
       "gem_seamless": 55
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-15T17:17:16.836396",
-    "updated_at": "2026-12-17T03:42:00.583490"
+    "updated_at": "2026-12-17T11:59:12.862009"
   },
   {
     "date": "2026-12-18",
@@ -2726,13 +2726,28 @@
     "model_highs": {
       "ecmwf_ifs025": 57,
       "gfs_seamless": 58,
-      "icon_seamless": 57,
-      "gem_seamless": 57
+      "icon_seamless": 58,
+      "gem_seamless": 56
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-16T08:12:08.221051",
-    "updated_at": "2026-12-17T03:42:02.189893"
+    "updated_at": "2026-12-17T11:59:14.123125"
+  },
+  {
+    "date": "2026-12-19",
+    "forecast": 59.6,
+    "model_highs": {
+      "ecmwf_ifs025": 58,
+      "gfs_seamless": 60,
+      "icon_seamless": 59,
+      "gem_seamless": 58
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-17T11:59:15.513057",
+    "updated_at": "2026-12-17T11:59:15.513062"
   }
 ]
