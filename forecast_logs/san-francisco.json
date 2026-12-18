@@ -2638,11 +2638,11 @@
       "icon_seamless": 57,
       "gem_seamless": 57
     },
-    "actual": 56.2,
-    "actual_source": "open_meteo_archive",
+    "actual": 56.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "56-57\u00b0F",
     "logged_at": "2026-12-11T22:32:21.702783",
-    "updated_at": "2026-12-14T23:42:24.769095"
+    "updated_at": "2026-12-18T21:22:10.911955"
   },
   {
     "date": "2026-12-14",
@@ -2698,41 +2698,41 @@
       "icon_seamless": 59,
       "gem_seamless": 60
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 57.8,
+    "actual_source": "open_meteo_archive",
+    "resolution_bin": "60-61\u00b0F",
     "logged_at": "2026-12-15T17:17:16.793003",
-    "updated_at": "2026-12-18T02:55:59.970882"
+    "updated_at": "2026-12-18T21:22:09.836552"
   },
   {
     "date": "2026-12-18",
-    "forecast": 60.6,
+    "forecast": 60.8,
     "model_highs": {
       "ecmwf_ifs025": 58,
-      "gfs_seamless": 58,
-      "icon_seamless": 60,
+      "gfs_seamless": 59,
+      "icon_seamless": 59,
       "gem_seamless": 63
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-16T20:29:29.672562",
-    "updated_at": "2026-12-18T16:59:20.115439"
+    "updated_at": "2026-12-18T21:22:05.294430"
   },
   {
     "date": "2026-12-19",
-    "forecast": 62.9,
+    "forecast": 62.4,
     "model_highs": {
       "ecmwf_ifs025": 60,
-      "gfs_seamless": 63,
-      "icon_seamless": 66,
+      "gfs_seamless": 62,
+      "icon_seamless": 64,
       "gem_seamless": 62
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-17T11:59:15.501107",
-    "updated_at": "2026-12-18T16:59:21.331057"
+    "updated_at": "2026-12-18T21:22:06.998447"
   },
   {
     "date": "2026-12-20",
@@ -2747,6 +2747,6 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-18T11:41:32.696271",
-    "updated_at": "2026-12-18T16:59:22.663197"
+    "updated_at": "2026-12-18T21:22:08.754777"
   }
 ]
