@@ -2492,29 +2492,32 @@
   },
   {
     "date": "2026-12-21",
-    "forecast": 7.6,
+    "forecast": 6.8,
     "model_highs": {
-      "gem_seamless": 6.7
+      "ecmwf_ifs025": 5.0,
+      "gfs_seamless": 6.7,
+      "icon_seamless": 5.6,
+      "gem_seamless": 6.1
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-19T11:11:45.761630",
-    "updated_at": "2026-12-20T16:27:32.156642"
+    "updated_at": "2026-12-20T20:50:41.128784"
   },
   {
     "date": "2026-12-22",
-    "forecast": 13.2,
+    "forecast": 12.9,
     "model_highs": {
-      "ecmwf_ifs025": 11.1,
-      "gfs_seamless": 12.2,
-      "icon_seamless": 12.2,
-      "gem_seamless": 13.3
+      "ecmwf_ifs025": 10.6,
+      "gfs_seamless": 12.8,
+      "icon_seamless": 11.7,
+      "gem_seamless": 12.8
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-20T11:19:10.631198",
-    "updated_at": "2026-12-20T16:27:34.206655"
+    "updated_at": "2026-12-20T20:50:42.414061"
   }
 ]
