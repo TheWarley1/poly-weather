@@ -2666,11 +2666,11 @@
       "icon_seamless": 46,
       "gem_seamless": 46
     },
-    "actual": 43.1,
-    "actual_source": "open_meteo_archive",
+    "actual": 45.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "44\u00b0F to 45\u00b0F",
     "logged_at": "2026-12-19T11:08:23.057408",
-    "updated_at": "2026-12-22T13:04:01.782799"
+    "updated_at": "2026-12-24T12:53:24.679660"
   },
   {
     "date": "2026-12-22",
@@ -2696,40 +2696,55 @@
       "icon_seamless": 57,
       "gem_seamless": 58
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 56.7,
+    "actual_source": "open_meteo_archive",
+    "resolution_bin": "58\u00b0F to 59\u00b0F",
     "logged_at": "2026-12-21T13:40:53.921506",
-    "updated_at": "2026-12-24T03:53:08.369950"
+    "updated_at": "2026-12-24T12:53:19.034782"
   },
   {
     "date": "2026-12-24",
-    "forecast": 27.1,
+    "forecast": 26.2,
     "model_highs": {
       "ecmwf_ifs025": 27,
-      "gfs_seamless": 28,
-      "icon_seamless": 28,
+      "gfs_seamless": 27,
+      "icon_seamless": 26,
       "gem_seamless": 24
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-22T13:04:00.708174",
-    "updated_at": "2026-12-24T03:53:10.150388"
+    "updated_at": "2026-12-24T12:53:14.415185"
   },
   {
     "date": "2026-12-25",
-    "forecast": 34.7,
+    "forecast": 33.9,
     "model_highs": {
       "ecmwf_ifs025": 35,
-      "gfs_seamless": 36,
+      "gfs_seamless": 35,
       "icon_seamless": 32,
-      "gem_seamless": 35
+      "gem_seamless": 33
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-23T12:47:42.671187",
-    "updated_at": "2026-12-24T03:53:11.907097"
+    "updated_at": "2026-12-24T12:53:15.710825"
+  },
+  {
+    "date": "2026-12-26",
+    "forecast": 40.3,
+    "model_highs": {
+      "ecmwf_ifs025": 41,
+      "gfs_seamless": 40,
+      "icon_seamless": 38,
+      "gem_seamless": 42
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-24T12:53:17.020187",
+    "updated_at": "2026-12-24T12:53:17.020191"
   }
 ]
