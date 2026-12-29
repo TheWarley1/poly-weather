@@ -2448,11 +2448,11 @@
     "model_highs": {
       "gem_seamless": 5.6
     },
-    "actual": 4.2,
-    "actual_source": "open_meteo_archive",
+    "actual": 5.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "5\u00b0C",
     "logged_at": "2026-12-25T12:46:33.844136",
-    "updated_at": "2026-12-27T21:40:10.931798"
+    "updated_at": "2026-12-29T14:08:13.550899"
   },
   {
     "date": "2026-12-28",
@@ -2461,37 +2461,52 @@
       "icon_seamless": 8.9,
       "gem_seamless": 9.4
     },
-    "actual": 10.2,
-    "actual_source": "open_meteo_archive",
+    "actual": 11.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "11\u00b0C",
     "logged_at": "2026-12-26T12:02:36.467722",
-    "updated_at": "2026-12-29T01:21:31.337895"
+    "updated_at": "2026-12-29T14:07:53.207558"
   },
   {
     "date": "2026-12-29",
-    "forecast": 11.5,
+    "forecast": 10.9,
     "model_highs": {
-      "gem_seamless": 10.6
+      "gem_seamless": 10.0
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-27T12:16:31.370210",
-    "updated_at": "2026-12-29T01:21:28.583706"
+    "updated_at": "2026-12-29T14:07:48.883561"
   },
   {
     "date": "2026-12-30",
     "forecast": 13.4,
     "model_highs": {
-      "ecmwf_ifs025": 13.3,
+      "ecmwf_ifs025": 12.2,
       "gfs_seamless": 13.3,
-      "icon_seamless": 10.6,
-      "gem_seamless": 12.2
+      "icon_seamless": 11.1,
+      "gem_seamless": 12.8
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-28T14:59:40.048858",
-    "updated_at": "2026-12-29T01:21:30.043966"
+    "updated_at": "2026-12-29T14:07:50.742352"
+  },
+  {
+    "date": "2026-12-31",
+    "forecast": 12.5,
+    "model_highs": {
+      "ecmwf_ifs025": 10.0,
+      "gfs_seamless": 11.1,
+      "icon_seamless": 11.1,
+      "gem_seamless": 13.9
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-29T14:07:52.539571",
+    "updated_at": "2026-12-29T14:07:52.539576"
   }
 ]
