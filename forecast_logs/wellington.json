@@ -2551,11 +2551,11 @@
       "gfs_seamless": 20.6,
       "icon_seamless": 20.0
     },
-    "actual": 20.5,
-    "actual_source": "open_meteo_archive",
+    "actual": 24.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "24\u00b0C",
     "logged_at": "2026-12-28T15:01:06.719972",
-    "updated_at": "2026-12-30T13:21:02.510500"
+    "updated_at": "2026-12-30T23:04:31.965147"
   },
   {
     "date": "2026-12-31",
@@ -2572,14 +2572,16 @@
   },
   {
     "date": "2027-01-01",
-    "forecast": 20.7,
+    "forecast": 20.8,
     "model_highs": {
-      "gfs_seamless": 19.4
+      "ecmwf_ifs025": 20.0,
+      "icon_seamless": 19.4,
+      "gem_seamless": 20.0
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-30T13:21:01.436439",
-    "updated_at": "2026-12-30T13:21:01.436445"
+    "updated_at": "2026-12-30T23:04:23.958540"
   }
 ]
