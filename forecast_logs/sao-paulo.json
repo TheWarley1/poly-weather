@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-07-03",
-    "forecast": 23.9,
-    "model_highs": {
-      "ecmwf_ifs025": 23.3,
-      "gfs_seamless": 25.0,
-      "icon_seamless": 23.3
-    },
-    "actual": 27.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "27\u00b0C",
-    "logged_at": "2026-07-02T02:05:09.923142",
-    "updated_at": "2026-07-04T08:22:24.741787"
-  },
-  {
     "date": "2026-07-04",
     "forecast": 15.6,
     "model_highs": {
@@ -2600,18 +2586,18 @@
       "icon_seamless": 34.4,
       "gem_seamless": 33.9
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 37.0,
+    "actual_source": "metar_iem",
+    "resolution_bin": "37\u00b0C",
     "logged_at": "2026-12-28T15:01:09.183211",
-    "updated_at": "2026-12-30T23:02:53.411822"
+    "updated_at": "2026-12-31T04:05:03.365407"
   },
   {
     "date": "2026-12-31",
-    "forecast": 35.8,
+    "forecast": 35.6,
     "model_highs": {
       "ecmwf_ifs025": 33.3,
-      "gfs_seamless": 35.0,
+      "gfs_seamless": 34.4,
       "icon_seamless": 35.0,
       "gem_seamless": 33.3
     },
@@ -2619,19 +2605,20 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-29T14:12:03.991174",
-    "updated_at": "2026-12-30T23:02:55.152520"
+    "updated_at": "2026-12-31T04:03:33.156543"
   },
   {
     "date": "2027-01-01",
-    "forecast": 33.0,
+    "forecast": 30.6,
     "model_highs": {
-      "icon_seamless": 31.7,
+      "ecmwf_ifs025": 27.2,
+      "gfs_seamless": 28.9,
       "gem_seamless": 31.1
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-30T13:18:59.359340",
-    "updated_at": "2026-12-30T23:04:29.676148"
+    "updated_at": "2026-12-31T04:04:42.819677"
   }
 ]
