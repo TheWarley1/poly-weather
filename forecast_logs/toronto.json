@@ -2538,17 +2538,28 @@
   },
   {
     "date": "2027-01-01",
-    "forecast": 3.1,
+    "forecast": 2.9,
     "model_highs": {
-      "ecmwf_ifs025": 2.2,
-      "gfs_seamless": 3.3,
-      "icon_seamless": 3.3,
-      "gem_seamless": 2.8
+      "gem_seamless": 3.3
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-30T13:18:54.885588",
-    "updated_at": "2026-12-31T13:37:01.164527"
+    "updated_at": "2026-12-31T22:59:11.092454"
+  },
+  {
+    "date": "2027-01-02",
+    "forecast": 0.9,
+    "model_highs": {
+      "ecmwf_ifs025": 0.6,
+      "icon_seamless": 0.6,
+      "gem_seamless": 1.1
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2026-12-31T23:00:05.476920",
+    "updated_at": "2026-12-31T23:00:05.476932"
   }
 ]
