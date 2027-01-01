@@ -2443,17 +2443,30 @@
   },
   {
     "date": "2027-01-02",
-    "forecast": -2.7,
+    "forecast": -2.9,
     "model_highs": {
-      "ecmwf_ifs025": -3.3,
-      "gfs_seamless": -0.6,
+      "gfs_seamless": 0.0,
       "icon_seamless": -4.4,
-      "gem_seamless": -2.2
+      "gem_seamless": -2.8
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-31T13:36:56.979641",
-    "updated_at": "2027-01-01T04:21:23.281377"
+    "updated_at": "2027-01-01T14:06:14.241949"
+  },
+  {
+    "date": "2027-01-03",
+    "forecast": 1.1,
+    "model_highs": {
+      "ecmwf_ifs025": 0.6,
+      "gfs_seamless": 5.6,
+      "gem_seamless": -1.1
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2027-01-01T14:07:24.202524",
+    "updated_at": "2027-01-01T14:07:24.202537"
   }
 ]
