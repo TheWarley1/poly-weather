@@ -2546,11 +2546,11 @@
       "icon_seamless": 19.4,
       "gem_seamless": 19.4
     },
-    "actual": null,
-    "actual_source": null,
-    "resolution_bin": null,
+    "actual": 21.0,
+    "actual_source": "metar_iem",
+    "resolution_bin": "21\u00b0C",
     "logged_at": "2026-12-31T13:36:56.452631",
-    "updated_at": "2027-01-02T03:54:18.509154"
+    "updated_at": "2027-01-02T12:46:33.296185"
   },
   {
     "date": "2027-01-03",
@@ -2566,5 +2566,20 @@
     "resolution_bin": null,
     "logged_at": "2027-01-01T14:04:50.856617",
     "updated_at": "2027-01-02T03:54:20.056997"
+  },
+  {
+    "date": "2027-01-04",
+    "forecast": 21.2,
+    "model_highs": {
+      "ecmwf_ifs025": 18.9,
+      "gfs_seamless": 20.0,
+      "icon_seamless": 20.6,
+      "gem_seamless": 20.6
+    },
+    "actual": null,
+    "actual_source": null,
+    "resolution_bin": null,
+    "logged_at": "2027-01-02T12:46:32.531710",
+    "updated_at": "2027-01-02T12:46:32.531717"
   }
 ]
