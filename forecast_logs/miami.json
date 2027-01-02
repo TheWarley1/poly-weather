@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-07-05",
-    "forecast": 91.0,
-    "model_highs": {
-      "ecmwf_ifs025": 90,
-      "gfs_seamless": 94,
-      "icon_seamless": 88,
-      "gem_seamless": 87
-    },
-    "actual": 94.0,
-    "actual_source": "metar_iem",
-    "resolution_bin": "94-95\u00b0F",
-    "logged_at": "2026-07-04T08:18:19.963460",
-    "updated_at": "2026-07-09T01:32:19.769662"
-  },
-  {
     "date": "2026-07-06",
     "forecast": 88.7,
     "model_highs": {
@@ -2669,11 +2654,11 @@
       "icon_seamless": 67,
       "gem_seamless": 66
     },
-    "actual": 65.5,
-    "actual_source": "open_meteo_archive",
+    "actual": 63.0,
+    "actual_source": "metar_iem",
     "resolution_bin": "62\u00b0F to 63\u00b0F",
     "logged_at": "2026-12-28T14:57:37.500003",
-    "updated_at": "2026-12-31T13:35:00.231565"
+    "updated_at": "2027-01-02T03:52:30.966382"
   },
   {
     "date": "2026-12-31",
@@ -2692,18 +2677,18 @@
   },
   {
     "date": "2027-01-01",
-    "forecast": 74.7,
+    "forecast": 75.2,
     "model_highs": {
       "ecmwf_ifs025": 73,
       "gfs_seamless": 75,
-      "icon_seamless": 72,
+      "icon_seamless": 74,
       "gem_seamless": 74
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-30T13:16:49.247230",
-    "updated_at": "2027-01-01T22:58:03.016794"
+    "updated_at": "2027-01-02T03:52:07.357299"
   },
   {
     "date": "2027-01-02",
@@ -2718,21 +2703,21 @@
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2026-12-31T13:34:52.116047",
-    "updated_at": "2027-01-01T22:58:04.227078"
+    "updated_at": "2027-01-02T03:52:08.791684"
   },
   {
     "date": "2027-01-03",
-    "forecast": 74.6,
+    "forecast": 75.2,
     "model_highs": {
       "ecmwf_ifs025": 73,
-      "gfs_seamless": 74,
-      "icon_seamless": 73,
+      "gfs_seamless": 75,
+      "icon_seamless": 74,
       "gem_seamless": 74
     },
     "actual": null,
     "actual_source": null,
     "resolution_bin": null,
     "logged_at": "2027-01-01T14:02:46.182973",
-    "updated_at": "2027-01-01T22:58:05.460860"
+    "updated_at": "2027-01-02T03:52:10.229324"
   }
 ]
